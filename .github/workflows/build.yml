@@ -44,6 +44,12 @@ jobs:
           "$JB_HOME/bin/jb" -v
         shell: bash
 
+      - name: Install Test Project Dependencies
+        run: |
+          $JB_HOME/bin/jb -p test installCompileDependencies
+          ls test/build/compile-libs
+        shell: bash
+
       - name: Build and run tests
         run: $JB_HOME/bin/jb -p test test
         shell: bash

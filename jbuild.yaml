@@ -1,0 +1,32 @@
+group: com.athaydes
+module: examples
+version: '0.0.0'
+
+# default is src
+source-dirs: [ src ]
+
+# default is resources
+resource-dirs: [ resources ]
+
+# The following options use the default values and could be omitted
+compile-libs-dir: build/compile-libs
+runtime-libs-dir: build/runtime-libs
+test-reports-dir: build/test-reports
+
+# Specify a jar to package this project into.
+# Use `output-dir` instead to keep class files unpacked.
+# default is `build/<project-dir>.jar`.
+output-jar: build/examples.jar
+
+# To be able to use the 'run' task without arguments, specify the main-class to run.
+# You can also run any class by invoking `jb run :--main-class=some.other.Class`.
+main-class: examples.Main
+
+# dependencies can be Maven artifacts or other jb projects
+dependencies:
+    # Examples:
+    #   org.slf4j:slf4j-api:2.0.16:
+    #   com.google.guava:guava:33.4.0-jre:
+    #     transitive: false
+    #     scope: all
+    {}

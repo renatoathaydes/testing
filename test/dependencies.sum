@@ -1,0 +1,7 @@
+net.bytebuddy:byte-buddy:1.17.1 8b5205fad48196a88d3d66dddff5a7417bce3596
+org.apiguardian:apiguardian-api:1.1.2 a231e0d844d2721b0fa1b238006d15c6ded6842a
+org.assertj:assertj-core:4.0.0-M1 fb1a111417e6893354881b6a78bcb47f7ce7cda2
+org.jspecify:jspecify:1.0.0 7425a601c1c7ec76645a78d22b8c6a627edee507
+org.junit.jupiter:junit-jupiter-api:6.1.2 1f05a853fa7e4189d79f7520ab515ce8c2624c6f
+org.junit.platform:junit-platform-commons:6.1.2 18fa9896a54f41722da2ea63f64b48cfe9b8100f
+org.opentest4j:opentest4j:1.3.0 152ea56b3a72f655d4fd677fc0ef2596c3dd5e6e

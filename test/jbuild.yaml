@@ -1,0 +1,19 @@
+group: com.athaydes
+module: tests
+version: '0.0.0'
+
+# default is src
+source-dirs: [ src ]
+
+# default is resources
+resource-dirs: [ resources ]
+
+# do not create a redundant jar for tests
+output-dir: build/classes
+
+# dependencies can be Maven artifacts or other jb projects
+dependencies:
+  org.junit.jupiter:junit-jupiter-api:6.1.2:
+  org.assertj:assertj-core:4.0.0-M1:
+  core-module:
+    path: ../

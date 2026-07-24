@@ -4,16 +4,16 @@ jobs:
   build:
     strategy:
       matrix:
-        os: [ ubuntu-latest ] # , macos-latest, windows-latest ]
+        os: [ ubuntu-latest , macos-latest, windows-latest ]
 #        java: [ 11, 17, 21, 25 ]
         java: [ 25 ]
         include:
           - os: ubuntu-latest
             oskind: linux-x86
-#          - os: macos-latest
-#            oskind: macos-arm64
-#          - os: windows-latest
-#            oskind: windows
+          - os: macos-latest
+            oskind: macos-arm64
+          - os: windows-latest
+            oskind: windows
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v7

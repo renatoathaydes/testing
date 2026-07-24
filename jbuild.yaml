@@ -16,7 +16,8 @@ test-reports-dir: build/test-reports
 # Specify a jar to package this project into.
 # Use `output-dir` instead to keep class files unpacked.
 # default is `build/<project-dir>.jar`.
-output-jar: build/examples.jar
+#output-jar: build/examples.jar
+output-dir: build/classes
 
 # To be able to use the 'run' task without arguments, specify the main-class to run.
 # You can also run any class by invoking `jb run :--main-class=some.other.Class`.

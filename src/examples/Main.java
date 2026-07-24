@@ -1,10 +1,13 @@
 package examples;
 
+import mod1.FromModule1;
+
 final class Main {
-    static String greeting() {
-        return "Hello world!";
+    public static String greeting() {
+        return FromModule1.hi() + " world!";
     }
+
     public static void main(String[] args) {
-        System.out.println(greeting());
+        System.out.println(FromModule1.hi());
     }
 }
